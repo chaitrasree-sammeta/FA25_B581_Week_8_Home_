@@ -388,7 +388,7 @@ The combination of Postman testing and Python implementation helped solidify und
 All code and documentation has been committed to:
 
 ```
-https://github.iu.edu/cnaiduch/FA25_B581_Week_8_Home
+https://github.com/chaitrasree-sammeta/FA25_B581_Week_8_Home_
 ```
 
 ### Repository Structure
