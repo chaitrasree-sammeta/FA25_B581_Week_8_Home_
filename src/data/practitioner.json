@@ -1,0 +1,51 @@
+{
+    "resourceType": "Practitioner",
+    "identifier": [
+        {
+            "use": "official",
+            "system": "urn:oid:2.16.528.1.1007.3.1",
+            "value": "874635264"
+        },
+        {
+            "use": "usual",
+            "system": "urn:oid:2.16.840.1.113883.2.4.6.3",
+            "value": "567IUI51C154"
+        }
+    ],
+    "name": [
+        {
+            "use": "official",
+            "family": "Bahubali",
+            "given": ["Prabhas"],
+            "suffix": ["MD"]
+        }
+    ],
+    "telecom": [
+        {
+            "system": "phone",
+            "value": "020556936",
+            "use": "work"
+        },
+        {
+            "system": "email",
+            "value": "prabhas.bahubali@bmc.nl",
+            "use": "work"
+        },
+        {
+            "system": "fax",
+            "value": "0205669283",
+            "use": "work"
+        }
+    ],
+    "address": [
+        {
+            "use": "work",
+            "line": ["Galapagosweg 91"],
+            "city": "Bheemapuram",
+            "postalCode": "Mahishmathi",
+            "country": "IND"
+        }
+    ],
+    "gender": "male",
+    "birthDate": "1998-11-07"
+}

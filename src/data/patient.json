@@ -1,0 +1,36 @@
+{
+    "resourceType": "Patient",
+    "meta": {
+        "profile": ["http://example.org/StructureDefinition/my-patient-profile"]
+    },
+    "identifier": [
+        {
+            "use": "official",
+            "system": "http://hospital.smarthealthit.org",
+            "value": "P1001"
+        }
+    ],
+    "active": true,
+    "name": [
+        {
+            "use": "official",
+            "family": "Singh",
+            "given": ["Dhoni"]
+        }
+    ],
+    "gender": "male",
+    "birthDate": "1983-06-15",
+    "deceasedBoolean": false,
+    "address": [
+        {
+            "use": "home",
+            "text": "789 Bollywood Lane, Jharkhand 400001",
+            "line": ["789 Bollywood Lane"],
+            "city": "Ranchi",
+            "district": "Mumbai District",
+            "state": "Jharkhand",
+            "postalCode": "400001",
+            "country": "IND"
+        }
+    ]
+}
