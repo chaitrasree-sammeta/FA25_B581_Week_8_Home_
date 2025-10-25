@@ -390,28 +390,3 @@ All code and documentation has been committed to:
 ```
 https://github.com/chaitrasree-sammeta/FA25_B581_Week_8_Home_
 ```
-
-### Repository Structure
-
-```
-FA25_B581_Week_8_Home/
-├── src/
-│   ├── exercise_1.py          # REST operations implementation
-│   └── exercise_2.py          # Profile validation and _include
-├── data/
-│   ├── practitioner.json      # Practitioner data for Exercise 1
-│   ├── patient_task2.json     # Patient data for Exercise 2
-│   └── condition_task2.json   # Condition data for Exercise 2
-├── .gitignore
-└── README.md                  # This file
-```
-
-### Files Included
-
-- **`src/exercise_1.py`**: Implementation of all 6 REST operations
-- **`src/exercise_2.py`**: Profile validation, resource linking, and _include search
-- **`data/practitioner.json`**: Practitioner resource for Exercise 1 Task 2
-- **`data/patient_task2.json`**: Patient resource conforming to my-patient-profile
-- **`data/condition_task2.json`**: Condition resource conforming to my-condition-profile
-- **`.gitignore`**: Git ignore file
-- **`README.md`**: Complete documentation of implementation and learnings
